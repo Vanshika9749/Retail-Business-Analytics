@@ -87,7 +87,7 @@ The Power BI report consists of three analytical pages designed to present retai
 | File                  | Description                                                                      |
 |-----------------------|----------------------------------------------------------------------------------|
 | Excel Analysis.xlsx   | Complete Excel workbook containing raw data, cleaned data and analytical sheets. |
-| Retail Analytics.pbix | Interactive Power BI report.                                                     |
+| Power_BI_Dashboard.pbix | Interactive Power BI report.                                                     |
 | Dashboard Screenshots | Visual previews of the three dashboard pages.                                    |
 
 ### Access the Excel Workbook
@@ -98,18 +98,18 @@ The complete Excel workbook is hosted externally because of its file size.
 The `.pbix` file is available in the `PowerBI Analyis` folder of this repository.
 
 ## Repository Structure
-
 Retail-Business-Analytics/
 │
+├── README.md
+├── Business_Insights.md
+│
 ├── PowerBI_Dashboard/
-│   └── Retail_Analytics.pbix
+│   └── Power_BI_Dashboard.pbix
 │
-├── Dashboard_Screenshots/
-│   ├── Executive_Overview.png
-│   ├── Sales_Analysis.png
-│   └── Customer_Analysis.png
-│
-└── README.md
+└── Dashboard_Screenshots/
+    ├── Retail Sales Overview.png
+    ├── Product Performance.png
+    └── Negative-Quantity Analysis.png
 
 ## Conclusion
 
