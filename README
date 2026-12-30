@@ -26,3 +26,13 @@ The objective is to evaluate sales performance, product contribution, customer a
 
 ## Conclusion
 This project demonstrates the use of Excel and Power BI to transform raw retail transaction data into meaningful business insights.
+
+## Power BI Dashboard Preview
+### 1. Retail Sales Overview
+![Retail Sales Overview](Dashboard_Screenshots/Retail%20Sales%20Overview.png)
+
+### 2. Product Performance
+![Product Performance](Dashboard_Screenshots/Product%20Performance.png)
+
+### 3. Negative-Quantity Analysis
+![Negative-Quantity Analysis](Dashboard_Screenshots/Negative-Quantity%20Analysis.png)
