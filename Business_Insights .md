@@ -83,20 +83,23 @@ The Power BI report consists of three analytical pages designed to present retai
 <img width="1076" height="792" alt="Negative-Quantity Analysis" src="https://github.com/user-attachments/assets/ea81bff7-3f2a-460c-9f8f-4b4301c59d10" />
 
 ## Project Files
-
-| File                  | Description                                                                      |
-|-----------------------|----------------------------------------------------------------------------------|
-| Excel Analysis.xlsx   | Complete Excel workbook containing raw data, cleaned data and analytical sheets. |
-| Power_BI_Dashboard.pbix | Interactive Power BI report.                                                     |
-| Dashboard Screenshots | Visual previews of the three dashboard pages.                                    |
+| File | Description |
+|---|---|
+| Excel Analysis.xlsx | Complete Excel workbook containing raw data, cleaned data and analytical sheets. |
+| Power_BI_Dashboard.pbix | Interactive Power BI report. |
+| Dashboard_Screenshots | Visual previews of the three dashboard pages. |
 
 ### Access the Excel Workbook
 The complete Excel workbook is hosted externally because of its file size.
-
 [Download Excel Analysis.xlsx](https://docs.google.com/spreadsheets/d/19JsYI8oGb6NRlZjaXi7W7qhGG58kbPOo/edit?usp=drive_link&ouid=104813572430686833186&rtpof=true&sd=true)
-### Power BI Report
-The `.pbix` file is available in the `PowerBI Analyis` folder of this repository.
 
+### Access the Power BI Report
+The Power BI dashboard file is available in the `PowerBI_Dashboard` folder of this repository.
+[Download Power BI Dashboard](PowerBI_Dashboard/Power_BI_Dashboard.pbix)
+
+### Dashboard Screenshots
+The three dashboard screenshots are available in the `Dashboard_Screenshots` folder.
+                                 
 ## Repository Structure
 Retail-Business-Analytics/
 │
